@@ -241,12 +241,12 @@ function executeSimpleHooks() {
 
   // Setup Modular Mod Functions
   // patchLibMoba(Assembly);
-  setupGMHooks(Assembly);
-  setupSkinHooks(Assembly);
-  setupUnreleasedHooks(Assembly);
-  setupBattleCommands(Assembly);
-  heroWithId(Assembly);
-  setupAuthID(Assembly);
+  // setupGMHooks(Assembly);
+  // setupSkinHooks(Assembly);
+  // setupUnreleasedHooks(Assembly);
+  // setupBattleCommands(Assembly);
+  // heroWithId(Assembly);
+  // setupAuthID(Assembly);
   // setupUIHooks(Assembly); // Dinonaktifkan karena tidak work
 }
 
